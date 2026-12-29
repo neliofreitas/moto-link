@@ -3,21 +3,49 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Abrir Moto</title>
+<title>Abrir Apps</title>
 <style>
-  body { font-family: sans-serif; display:flex; flex-direction:column; align-items:center; justify-content:center; height:100vh; margin:0; background:#f2f2f2; }
-  a.btn {
-    display:inline-block; padding:22px 44px; background:#00a3e0; color:#fff;
-    text-decoration:none; font-size:20px; border-radius:14px;
-    box-shadow:0 3px 8px rgba(0,0,0,.3);
+  body {
+    font-family: sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    margin: 0;
+    background: #f2f2f2;
+    gap: 16px;
+    padding: 20px;
   }
-  p { color:#555; margin-top:20px; font-size:14px; text-align:center; padding:0 20px; }
+  a.btn {
+    display: inline-block;
+    width: 100%;
+    max-width: 300px;
+    padding: 20px;
+    color: #fff;
+    text-decoration: none;
+    font-size: 18px;
+    border-radius: 14px;
+    text-align: center;
+    box-shadow: 0 3px 8px rgba(0,0,0,.3);
+    box-sizing: border-box;
+  }
+  .moto { background: #00a3e0; }
+  .talkback { background: #4285f4; }
+  p { color:#555; margin-top:10px; font-size:13px; text-align:center; }
 </style>
 </head>
 <body>
-  <a class="btn" href="intent://com.motorola.moto/#Intent;scheme=android-app;S.browser_fallback_url=https%3A%2F%2Fplay.google.com%2Fstore%2Fapps%2Fdetails%3Fid%3Dcom.motorola.moto;end">
+
+  <a class="btn moto" href="intent://com.motorola.moto/#Intent;scheme=android-app;S.browser_fallback_url=https%3A%2F%2Fplay.google.com%2Fstore%2Fapps%2Fdetails%3Fid%3Dcom.motorola.moto;end">
     Abrir app Moto
   </a>
+
+  <a class="btn talkback" href="intent://com.google.android.marvin.talkback/#Intent;scheme=android-app;S.browser_fallback_url=https%3A%2F%2Fplay.google.com%2Fstore%2Fapps%2Fdetails%3Fid%3Dcom.google.android.marvin.talkback%26hl%3Dpt;end">
+    Abrir TalkBack
+  </a>
+
   <p>Se o app não estiver instalado, abre a Play Store.</p>
+
 </body>
 </html>
