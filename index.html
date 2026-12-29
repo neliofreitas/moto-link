@@ -1,51 +1,78 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Abrir Apps</title>
-<style>
-  body {
-    font-family: sans-serif;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    min-height: 100vh;
-    margin: 0;
-    background: #f2f2f2;
-    gap: 16px;
-    padding: 20px;
-  }
-  a.btn {
-    display: inline-block;
-    width: 100%;
-    max-width: 300px;
-    padding: 20px;
-    color: #fff;
-    text-decoration: none;
-    font-size: 18px;
-    border-radius: 14px;
-    text-align: center;
-    box-shadow: 0 3px 8px rgba(0,0,0,.3);
-    box-sizing: border-box;
-  }
-  .moto { background: #00a3e0; }
-  .talkback { background: #4285f4; }
-  p { color:#555; margin-top:10px; font-size:13px; text-align:center; }
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Abrir Apps e Configurações</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      margin: 0;
+      background: #f2f2f2;
+      gap: 16px;
+      padding: 20px;
+      box-sizing: border-box;
+    }
+
+    a.btn {
+      display: inline-block;
+      width: 100%;
+      max-width: 300px;
+      padding: 20px;
+      color: #fff;
+      text-decoration: none;
+      font-size: 18px;
+      border-radius: 14px;
+      text-align: center;
+      box-shadow: 0 3px 8px rgba(0,0,0,.3);
+      box-sizing: border-box;
+    }
+
+    .moto { background: #00a3e0; }
+    .talkback { background: #4285f4; }
+    .bateria { background: #287d3c; }
+    .acessibilidade { background: #7545b5; }
+
+    p {
+      color: #555;
+      margin-top: 10px;
+      font-size: 13px;
+      text-align: center;
+      max-width: 320px;
+    }
+  </style>
 </head>
 <body>
 
-  <a class="btn moto" href="intent://com.motorola.moto/#Intent;scheme=android-app;S.browser_fallback_url=https%3A%2F%2Fplay.google.com%2Fstore%2Fapps%2Fdetails%3Fid%3Dcom.motorola.moto;end">
+  <a class="btn moto"
+     href="intent://com.motorola.moto/#Intent;scheme=android-app;S.browser_fallback_url=https%3A%2F%2Fplay.google.com%2Fstore%2Fapps%2Fdetails%3Fid%3Dcom.motorola.moto;end">
     Abrir app Moto
   </a>
 
-  <a class="btn talkback" href="intent://com.google.android.marvin.talkback/#Intent;scheme=android-app;S.browser_fallback_url=https%3A%2F%2Fplay.google.com%2Fstore%2Fapps%2Fdetails%3Fid%3Dcom.google.android.marvin.talkback%26hl%3Dpt;end">
+  <a class="btn talkback"
+     href="intent://com.google.android.marvin.talkback/#Intent;scheme=android-app;S.browser_fallback_url=https%3A%2F%2Fplay.google.com%2Fstore%2Fapps%2Fdetails%3Fid%3Dcom.google.android.marvin.talkback%26hl%3Dpt;end">
     Abrir TalkBack
   </a>
 
-  <p>Se o app não estiver instalado, abre a Play Store.</p>
+  <a class="btn bateria"
+     href="intent:#Intent;action=android.settings.BATTERY_SAVER_SETTINGS;category=android.intent.category.BROWSABLE;package=com.android.settings;end">
+    Abrir Economia de bateria
+  </a>
+
+  <a class="btn acessibilidade"
+     href="intent:#Intent;action=android.settings.ACCESSIBILITY_SETTINGS;category=android.intent.category.BROWSABLE;package=com.android.settings;end">
+    Abrir Acessibilidade
+  </a>
+
+  <p>
+    Toque nos botões pelo Chrome no Android.
+    Moto e TalkBack abrem a Play Store se o aplicativo não estiver instalado.
+  </p>
 
 </body>
 </html>
